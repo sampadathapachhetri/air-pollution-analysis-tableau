@@ -31,6 +31,10 @@ The interactive dashboard consists of five visualizations:
 4. Seasonal Line Chart – Monthly and seasonal trends.
 5. Scatter Plot – Relationship between wind speed and NO₂ concentrations.
 
+## Dashboard Preview
+
+![Air Pollution Analysis Dashboard](dashboard/dashboard-screenshot.png)
+
 ## Key Features
 
 - Interactive state-level filtering.
